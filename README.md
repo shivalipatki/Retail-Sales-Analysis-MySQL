@@ -16,9 +16,9 @@ Analyze transaction activity by time of day.
 
 #Tools & Technologies
 
-MySQL
-SQL
-CSX
+--MySQL
+--SQL
+--CSV
 
 #Dataset Description
 
@@ -26,94 +26,94 @@ The project uses a transaction-level retail sales dataset where each row represe
 
 Dataset Columns
 
-Transaction ID
-Sale Date
-Sale Time
-Customer ID
-Gender
-Age
-Product Category
-Price Per Unit
-Quantity
-Cost of Goods Sold (COGS)
-Total Sale
+-Transaction ID
+-Sale Date
+-Sale Time
+-Customer ID
+-Gender
+-Age
+-Product Category
+-Price Per Unit
+-Quantity
+-Cost of Goods Sold (COGS)
+-Total Sale
 
 #Data Cleaning
 
 The following data cleaning steps were performed before analysis:
 
-Identified records containing missing values.
-Removed records with NULL values in required fields.
-Checked blank values in Gender and Category fields.
-Standardized gender values:
+1)Identified records containing missing values.
+2)Removed records with NULL values in required fields.
+3)Checked blank values in Gender and Category fields.
+4)Standardized gender values:
 M -> Male
 F -> Female
-Verified the cleaned dataset.
+5)Verified the cleaned dataset.
 
 #SQL Concepts Used
 
 The project demonstrates the use of:
 
-SELECT
-WHERE
-ORDER BY
-GROUP BY
+-SELECT
+-WHERE
+-ORDER BY
+-GROUP BY
 
 Aggregate Functions
 
-SUM()
-COUNT()
-AVG()
-DISTINCT
-Common Table Expressions (CTEs)
-Window Functions (RANK)
-CASE Statements
-Date Filtering
-Data Cleaning using UPDATE and DELETE
-Primary Key Validation
+-SUM()
+-COUNT()
+-AVG()
+-DISTINCT
+-Common Table Expressions (CTEs)
+-Window Functions (RANK)
+-CASE Statements
+-Date Filtering
+-Data Cleaning using UPDATE and DELETE
+-Primary Key Validation
 
 #Business Questions
 
-The analysis answers the following business questions:
-Retrieve all sales made on November 5, 2022.
-Find Clothing transactions with quantity greater than 2 during November 2022.
-Calculate sales revenue and transaction count by product category.
-Find the average age of customers purchasing Beauty products.
-Identify transactions with sales greater than 1,000.
-Compare transaction counts by gender and category.
-Identify the best-selling month in each year.
-Find the top five customers based on total sales.
-Count unique customers by product category.
-Analyze transactions by Morning, Afternoon, and Evening shifts.
+1)The analysis answers the following business questions:
+2)Retrieve all sales made on November 5, 2022.
+3)Find Clothing transactions with quantity greater than 2 during November 2022.
+4)Calculate sales revenue and transaction count by product category.
+5)Find the average age of customers purchasing Beauty products.
+6)Identify transactions with sales greater than 1,000.
+7)Compare transaction counts by gender and category.
+8)Identify the best-selling month in each year.
+9)Find the top five customers based on total sales.
+10)Count unique customers by product category.
+11)Analyze transactions by Morning, Afternoon, and Evening shifts.
 
 #Additional Validation
 
-The project also includes validation queries to:
-Count total records
-Calculate overall sales
-Check duplicate Transaction IDs
+-The project also includes validation queries to:
+-Count total records
+-Calculate overall sales
+-Check duplicate Transaction IDs
 
 #Key Findings
 
-Electronics generated the highest total sales, followed by Clothing and Beauty.
-The average age of Beauty customers was 40.39 years.
-Customer ID 3 recorded the highest cumulative purchases.
-December was the highest sales month in both years included in the analysis.
-The Evening shift recorded the largest number of transactions.
-Clothing had the highest number of unique customers.
-Transaction counts varied across gender and product categories, supporting further customer behavior analysis.
+-Electronics generated the highest total sales, followed by Clothing and Beauty.
+-The average age of Beauty customers was 40.39 years.
+-Customer ID 3 recorded the highest cumulative purchases.
+-December was the highest sales month in both years included in the analysis.
+-The Evening shift recorded the largest number of transactions.
+-Clothing had the highest number of unique customers.
+-Transaction counts varied across gender and product categories, supporting further customer behavior analysis.
 
 #Business Value
 
 This analysis helps businesses:
 
-Compare sales performance across product categories.
-Understand customer demographics.
-Identify high-value customers for retention strategies.
-Recognize seasonal sales trends for inventory planning.
-Improve staffing decisions using transaction timing.
-Evaluate customer reach across product categories.
-Support business decisions using SQL-based analysis.
+-Compare sales performance across product categories.
+-Understand customer demographics.
+-Identify high-value customers for retention strategies.
+-Recognize seasonal sales trends for inventory planning.
+-Improve staffing decisions using transaction timing.
+-Evaluate customer reach across product categories.
+-Support business decisions using SQL-based analysis.
 
 #Conclusion
 
